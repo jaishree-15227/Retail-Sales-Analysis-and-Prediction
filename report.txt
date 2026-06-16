@@ -1,0 +1,20 @@
+Retail Sales Analysis Report
+
+Dataset:
+Monthly Sales Data
+
+Key Findings:
+
+1. Sales increased steadily throughout the year.
+2. Strong positive trend observed.
+3. Linear Regression successfully modeled the data.
+4. Future sales are expected to continue increasing.
+
+Visualizations:
+
+- Actual Sales Trend
+- Predicted Sales Trend
+
+Conclusion:
+
+The retail business experienced continuous growth and future sales are expected to rise.
